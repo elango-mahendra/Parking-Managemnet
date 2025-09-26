@@ -64,7 +64,7 @@ lokeshvivek2511-parkingmanagement-freelancing-/
 ### Installation Steps
 1. Clone the repository:
    ```sh
-   git clone https://github.com/your-repo/parking-management.git
+   git clone https://github.com/elango-mahendra/parking-managemnet.git
    cd parking-management
    ```
 2. Install dependencies:
