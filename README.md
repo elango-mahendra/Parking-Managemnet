@@ -79,5 +79,10 @@ lokeshvivek2511-parkingmanagement-freelancing-/
 ## 📬 Contact
 For queries or collaborations, feel free to reach out!
 
+* 📧 Email: [elangomahendran2003@gmail.com](mailto:elangomahendran2003@gmail.com)
+* 💼 LinkedIn: [linkedin.com/in/elango-mahendran](https://www.linkedin.com/in/elango-mahendran)
+* 💻 GitHub: [@elango-mahendra](https://github.com/elango-mahendra)
+
+
 #Freelancing #WebDevelopment #PyQt #ParkingManagement #Python #MongoDB
 
