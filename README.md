@@ -19,7 +19,7 @@ This **Parking Management System** is a **PyQt-based application** designed to h
 
 ## 📂 Directory Structure
 ```
-lokeshvivek2511-parkingmanagement-freelancing-/
+elango-mahendra-parkingmanagement-freelancing-/
 ├── auth.py                # Handles authentication
 ├── database.py            # Database connection and queries
 ├── main.py                # Entry point of the application
